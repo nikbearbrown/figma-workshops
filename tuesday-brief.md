@@ -1,6 +1,8 @@
 # Figma and education: discussion brief for Tuesday, December 8
 
-**The argument:** Figma is familiar as a place to design how something looks. With MCP it can also be where a team specifies how something should work, hands the specification to an agent, and checks what came back. That makes it relevant to faculty, data storytellers, researchers, program staff, engineers, and students who would not call themselves designers. Underuse is our hypothesis, not a market statistic. Ask Figma whether they see adoption outside design programs and whether they can measure it without individual surveillance.
+**First topic: evangelism for non-designers.** Professors and students already design websites, slides, posters, figures and portfolios. Start with what they need to make, not a tour of Figma or Make. Show how a supported agent can bring the materials they already work with into Figma, produce editable alternatives, and help them choose what works. See [Nik’s first discussion note](note-01-evangelism.md) for faculty and student examples and the existing tools. Treat underuse as an observation to investigate, not a market statistic.
+
+**Lead examples:** A faculty member finds the right guidance on the committee site; a student makes their contribution legible on a portfolio site. Use the committee demo below and discuss the portfolio as the student counterpart.
 
 **The gap:** Generating a plausible output is easy. It is harder to retain the source, express edge cases, keep work editable, put it in front of a user, and defend a revision. Most course examples should compare their new workflow against the ordinary one: slides, spreadsheet, paper, CMS, or LMS. If the shared canvas doesn't improve an observable handoff or judgment, don't require it.
 
