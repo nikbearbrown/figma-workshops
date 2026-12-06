@@ -58,7 +58,7 @@ None of these require Figma to change anything. They are skills on top of the MC
 
 Bad interfaces create training demand. Much of what institutions call a training problem is a tool nobody can figure out. Chapter 1's barrier-first step makes this explicit: before designing a lesson, check whether fixing the tool removes the need for one.
 
-So the order is: the [committee website pilot](committee-site.md) makes a tool usable; this workshop handles what remains a genuine capability gap. In one line: we don't train people around bad design.
+So the order is: [Workshop 2](workshop-02-design-assistant.md) makes tools usable; this workshop handles what remains a genuine capability gap. In one line: we don't train people around bad design.
 
 ## Agenda (2.5 hours)
 
@@ -74,7 +74,7 @@ So the order is: the [committee website pilot](committee-site.md) makes a tool u
 | 1:55–2:20 | Peer run | A partner works through practice, then a fresh case with no AI and no hints. Leave one field blank on purpose to test recovery | Prototype or paper. The fresh case stays out of the agent's context |
 | 2:20–2:30 | Revision memo | One observation, one change, and one independent check that would show whether the change worked | [Frictional evidence card](frictional-evidence.md) |
 
-**Default content:** the fictional [Route a kit return](https://github.com/nikbearbrown/learning-experience-design-ai-one/tree/main/module) mini-module. **Bring-your-own lane:** faculty may bring a real policy or procedure instead, with no identifiable learner data.
+**Default content:** the fictional [Route a kit return](https://github.com/nikbearbrown/learning-experience-design-ai-one/tree/main/module) mini-module. **Bring-your-own lane:** faculty may bring a real policy or procedure instead, following the lane structure from [Workshop 2](workshop-02-design-assistant.md), with no identifiable learner data.
 
 ## Open issues before this runs
 
