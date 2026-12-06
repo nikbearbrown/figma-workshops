@@ -21,7 +21,7 @@
 | Creative-direction check | `design-check` | Separate mechanical findings from what a director must decide |
 | AI Readiness | Frictional template/rubric and separate audit, build, decide, suggest skills | Transfer the evidence practice, not wholesale policy or student logs |
 
-The main guide contains 14 Figma skill names in two directories (`skills` and `skills-figquery`); count the names once, not as 28 separate workflows. The workflow extensions and specialist examples are listed separately. This is the scoped local inventory, not a claim to have read unpublished or inaccessible skills in Figma's own agent account.
+The main guide contains 14 Figma skill names in two directories (`skills` and `skills-figquery`). Eleven pairs are byte-identical; three are distinct implementations of the same named workflow. The differences affect operation: `figma-use` uses different node-authoring interfaces; `figma-generate-design` differs in its editable-deliverable gate and source-image handling; `figma-generate-library` differs in scope and batching rules. Pick the variant matching the connected runtime; do not mix their instructions. The three educational review-run skill files are identical to their parent and count once. Workflow extensions and project examples are listed separately. This is the scoped local inventory, not a claim to have read unpublished or inaccessible skills in Figma's own agent account.
 
 ## What Figma and its agent actually do
 
