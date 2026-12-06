@@ -7,6 +7,7 @@ A proposed workshop series for instructors, students, researchers, engineers, an
 ## Start here
 
 - [Note 1: Evangelism for non-designers](note-01-evangelism.md): Nik’s opening points for the Figma advocate.
+- [Note 2: AI readiness for engineering work](note-02-ai-readiness.md): how Design Engineering connects Figma to job tasks.
 - [Tuesday discussion brief](tuesday-brief.md): argument, demonstration, and three asks for Figma.
 - [Use-case matrix](use-case-matrix.md): 28 ways to use Figma across disciplines, plus when not to use it.
 - [Workshop pilot](workshops/committee-site.md): test one campus website task on a safe replica.
