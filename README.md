@@ -9,7 +9,7 @@ A proposed workshop series for instructors, students, researchers, engineers, an
 - [Note 1: Evangelism for non-designers](note-01-evangelism.md): Nik’s opening points for the Figma advocate.
 - [Note 2: AI readiness for engineering work](note-02-ai-readiness.md): how Design Engineering connects Figma to job tasks.
 - [Note 3: Learning experience design](note-03-learning-experience-design.md): design for practice, feedback, and transfer.
-- [Note 4: Figma Make versus the MCP](note-04-figma-make-vs-mcp.md): where Make's limits hit educators, and how the MCP gets around them.
+- [Note 4: Where Figma Make fits](note-04-figma-make-vs-mcp.md): what Make does well, and the domain layer we add through the MCP.
 - [Workshop 2 draft: Figma as a design assistant for any job](workshops/workshop-02-design-assistant.md): non-designers get several drafts from their own material, then judge, test and refine one.
 - [Workshop 3 draft: Design for learning, not just for use](workshops/workshop-03-learning-experience-design.md): turn a policy into a practice sequence with a fresh case.
 - [Tuesday discussion brief](tuesday-brief.md): argument, demonstration, and three asks for Figma.
