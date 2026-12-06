@@ -1,0 +1,19 @@
+# Figma and education: discussion brief for Tuesday, December 8
+
+**The argument:** Figma is familiar as a place to design how something looks. With MCP it can also be where a team specifies how something should work, hands the specification to an agent, and checks what came back. That makes it relevant to faculty, data storytellers, researchers, program staff, engineers, and students who would not call themselves designers. Underuse is our hypothesis, not a market statistic. Ask Figma whether they see adoption outside design programs and whether they can measure it without individual surveillance.
+
+**The gap:** Generating a plausible output is easy. It is harder to retain the source, express edge cases, keep work editable, put it in front of a user, and defend a revision. Most course examples should compare their new workflow against the ordinary one: slides, spreadsheet, paper, CMS, or LMS. If the shared canvas doesn't improve an observable handoff or judgment, don't require it.
+
+**Show one thing:** Use the COE Committee on AI website if the authorized before and after states can be opened and shown. Have a faculty member locate one verified resource under the same task prompt in each. Demonstrate one evidence-backed correction on a duplicate, not a wholesale generation demo. Then show one Frictional evidence card: what someone expected, what they observed, what changed, and which AI suggestion they rejected. If the original boards aren't available, use [the fictional committee fixture](workshops/committee-site.md) and label it as such. No claim is made here about how the actual redesign performed.
+
+**Offer three pilots, in order:**
+1. **Campus committee website.** High relevance, no specialist designer needed. One visible task and one controlled exception. Keep content provenance and the human publishing gate.
+2. **Agent workflow in FigJam.** Make two people agree on approval, uncertainty and rollback before generating a test scaffold. Ask an agent to flag a missing path, then deliberately fail one test.
+3. **Evidence-first data slide.** Start from a frozen table in a reproducible analysis. Ask an agent to lay out a slide and then have learners find a changed denominator or an unsupported claim. A text equivalent travels with the chart.
+
+**Ask Figma for:**
+- A documented higher-education sandbox with predictable read/write scope, credits and seat behavior. Let an instructor preflight a class without sending every student through a paid or fragile workflow.
+- A reference template with an editable source and a nonvisual/text alternative: web task → FigJam sketch → editable design or Slides → code handoff. Growth beyond design majors is the point.
+- An instructor-safe, opt-in way to export selected checkpoints, decisions and artifact links. Separate identities and collaborator attribution where possible. No continuous replay, attempt counting, prompt collection or grading by activity.
+
+For a follow-up: ask for one advocate design partner, one engineering/education contact to confirm access and privacy, and agreement on a small, task-based pilot. A successful trial shows clearer handoffs or fewer verified task errors, not merely faster production.
