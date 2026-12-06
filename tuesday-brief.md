@@ -11,6 +11,8 @@
 2. **Agent workflow in FigJam.** Make two people agree on approval, uncertainty and rollback before generating a test scaffold. Ask an agent to flag a missing path, then deliberately fail one test.
 3. **Evidence-first data slide.** Start from a frozen table in a reproducible analysis. Ask an agent to lay out a slide and then have learners find a changed denominator or an unsupported claim. A text equivalent travels with the chart.
 
+**Optional if Specs is enabled:** [Rehearse one scoped edit](workshops/spec-edit-rehearsal.md) beside the diagram. Show an ambiguous instruction that must not change either section, then a precise edit with readback. Keep the GitHub Markdown as the review copy.
+
 **Ask Figma for:**
 - A documented higher-education sandbox with predictable read/write scope, credits and seat behavior. Let an instructor preflight a class without sending every student through a paid or fragile workflow.
 - A reference template with an editable source and a nonvisual/text alternative: web task → FigJam sketch → editable design or Slides → code handoff. Growth beyond design majors is the point.

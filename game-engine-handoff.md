@@ -10,6 +10,12 @@ Keep this work separate from the paused films and the Game AI book. It is a comp
 
 **Common lab:** In one settings screen show enabled, disabled, focused, error and confirmed states. Use high-contrast themes, enlarged text, two aspect ratios, and a long translation. Check that focus returns to the triggering control after closing a modal, Back leaves the screen predictably, and a modified setting survives restart. Label all authored and third-party assets and verify font redistribution separately. Image exports are assets, not editable layouts. A failed import is useful evidence if the loss and corrected behavior are shown.
 
+## Motion handoff
+
+Use a pause-menu entrance as one bounded example. Specify a 180 ms entrance, which control receives initial focus, what Back does mid-transition, and the no-motion state. Figma's [`get_motion_context` tool](https://developers.figma.com/docs/figma-mcp-server/tools-and-prompts/#get_motion_context) is documented to return keyframe tracks and easing for animated Figma Design nodes; its web snippets are not engine code. The [Motion export guide](https://help.figma.com/hc/en-us/articles/41307983648407-Export-animations-from-Figma) lists Lottie and dotLottie export with effect limitations. Those exports are optional assets only if the selected engine player supports them and renders acceptably.
+
+Implement input, focus, cancellation and reduced motion in Godot, Unity or Unreal. Test keyboard/gamepad confirm and Back both before and after the entrance completes, then repeat with motion disabled. Check that transitions do not lose focus or consume an input twice. No Motion extraction, Lottie export, or engine playback was run here.
+
 **Checks performed:** The existing Godot bridge’s 23 Python conversion tests passed on the Mac. This pass did not acquire a fresh Figma export or verify the UI in a running Godot, Unity, or Unreal project.
 
 **Boundaries:** Figma is not the runtime for game AI, physics, interactive 3D scenes, collision, or engine-native animation. A finished mockup neither proves the game plays nor certifies accessibility. A third-party importer belongs in an experimental row only after checking its source, engine version, license, supported operations and output on a fixture. No such Unity/Unreal import has been tested for this proposal.
