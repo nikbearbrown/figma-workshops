@@ -41,7 +41,7 @@ Figma's own agent now takes custom skills and tools, and Figma's docs say skills
 
 > Figma provides the canvas and a skills mechanism. What we bring is the domain layer: rulebooks, checks against those rules, write receipts, and decision trails, packaged for people who aren't designers.
 
-That makes these tools a demonstration of Figma's architecture working as intended, a better position than competing with Make. [Note 4](../note-04-figma-make-vs-mcp.md) lays out where Make fits and what the skills add.
+That makes these tools a demonstration of Figma's architecture working as intended, a better position than competing with Make. [Note 4](../notes/note-04-figma-make-vs-mcp.md) lays out where Make fits and what the skills add.
 
 ### What's missing: evidence that the expert layer helps
 
@@ -183,7 +183,7 @@ The core of the workshop. Print it on one card.
 
 ### Where "States, Not Screens" fits
 
-The engineering workshop from the earlier brief becomes an advanced block for the app and agent-diagram lanes, for Track 3 and engineer-leaning Track 2 participants. It covers the bounded handoff, the test proving that a missing required input blocks submission, and the build-to-design comparison (see [Note 2](../note-02-ai-readiness.md) and the [scoped Spec edit](spec-edit-rehearsal.md)). It is also the natural follow-on session after this workshop.
+The engineering workshop from the earlier brief becomes an advanced block for the app and agent-diagram lanes, for Track 3 and engineer-leaning Track 2 participants. It covers the bounded handoff, the test proving that a missing required input blocks submission, and the build-to-design comparison (see [Note 2](../notes/note-02-ai-readiness.md) and the [scoped Spec edit](spec-edit-rehearsal.md)). It is also the natural follow-on session after this workshop.
 
 ## For the Tuesday conversation
 

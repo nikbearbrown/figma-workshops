@@ -10,17 +10,9 @@ A proposed workshop series for instructors, students, researchers, engineers, an
 
 ## Start here
 
-- [Note 1: Evangelism for non-designers](note-01-evangelism.md): Nik’s opening points for the Figma advocate.
-- [Note 2: AI readiness for engineering work](note-02-ai-readiness.md): how Design Engineering connects Figma to job tasks.
-- [Note 3: Learning experience design](note-03-learning-experience-design.md): design for practice, feedback, and transfer.
-- [Note 4: Where Figma Make fits](note-04-figma-make-vs-mcp.md): what Make does well, and the domain layer we add through the MCP.
 - [Workshop 1 draft: Figma for educators and students](workshops/workshop-01-educators-and-students.md): bring something you already made and leave with a better version.
 - [Workshop 2 draft: Figma as a design assistant for any job](workshops/workshop-02-design-assistant.md): non-designers get several drafts from their own material, then judge, test and refine one.
 - [Workshop 3 draft: Design for learning, not just for use](workshops/workshop-03-learning-experience-design.md): turn a policy into a practice sequence with a fresh case.
-- [Tuesday discussion brief](tuesday-brief.md): argument, demonstration, and three asks for Figma.
-- [Use-case matrix](use-case-matrix.md): 28 ways to use Figma across disciplines, plus when not to use it.
-- [Workshop pilot](workshops/committee-site.md): test one campus website task on a safe replica.
-- [Claude Code research prompt](workshops/claude-code-research-prompt.md): expand and verify the research in your workspace.
 
 ## The workshop series
 
@@ -37,7 +29,6 @@ A proposed workshop series for instructors, students, researchers, engineers, an
 | [1. Figma for educators and students](workshops/workshop-01-educators-and-students.md) | Improve one thing you already made, check it with three questions, and decide whether it beat your usual tool | Rough draft; not yet run |
 | [2. Figma as a design assistant for any job](workshops/workshop-02-design-assistant.md) | Bring a real system, get structurally different drafts, then judge, test and refine one with a written reason. Workflow and agent mapping is its diagram lane and advanced block | Rough draft; not yet run |
 | [3. Design for learning, not just for use](workshops/workshop-03-learning-experience-design.md) | Turn a policy into a practice sequence (attempt, feedback, revision, fresh case) and check it with a peer run | Rough draft; not yet run |
-| [Pilot: redesign a committee website without inventing a policy](workshops/committee-site.md) | Compare a baseline with an editable, sourced redesign using a real task | Facilitator draft with a synthetic fixture |
 | Defend one design decision | Use the Frictional approach to show why a decision changed, without collecting unnecessary activity data | Proposed; [evidence card](workshops/frictional-evidence.md) drafted |
 
 ## How to teach or study it
@@ -48,8 +39,6 @@ Start with a task and its success criteria. Record a learner’s first decision;
 
 | Resource | Link | Coverage | Status |
 |---|---|---|---|
-| Discussion brief | [Tuesday](tuesday-brief.md) | One conversation | Draft |
-| Use cases | [Matrix](use-case-matrix.md) | 28 examples | Proposed, not classroom-tested |
 | Tool and skill inventory | [Evidence inventory](evidence-inventory.md) | Local sources and official platform references | Partial; live board access not verified |
 | Games | [Engine handoff](game-engine-handoff.md) | Godot, Unity, Unreal | Existing Godot bridge; no claim of a Unity or Unreal importer |
 | Workshops and practice | [Workshop index](workshops/README.md) | One walkthrough, three workshop drafts, one evidence card, one research prompt | Draft |

@@ -15,7 +15,7 @@ Figma's architecture already allows for this. Figma's agent takes custom skills 
 | What we needed | What Make offers today | What we add through the MCP |
 |---|---|---|
 | Book-scale context: whole manuscripts, hundreds of source files, datasets | Attachments per prompt: up to 10 files, PDFs up to 5MB, text files up to 1MB, and 30 attachments in total per Education-plan Make file. Figma's guidance notes that large attachments can slow prompts | The agent reads the full corpus locally, one chapter at a time, distills the relevant rules with page or file pointers, and the skills draw from those rules |
-| Work alongside an existing game or app project | Uploads of supported file types, sized in megabytes. A multi-gigabyte Godot project isn't something we'd upload | The project stays on disk. figma-to-godot reads UI frames and variables from Figma and writes Godot scenes and themes, with an import report of anything that didn't carry over (see [game engine handoff](game-engine-handoff.md)) |
+| Work alongside an existing game or app project | Uploads of supported file types, sized in megabytes. A multi-gigabyte Godot project isn't something we'd upload | The project stays on disk. figma-to-godot reads UI frames and variables from Figma and writes Godot scenes and themes, with an import report of anything that didn't carry over (see [game engine handoff](../game-engine-handoff.md)) |
 | Predictable cost for a class | Prompts spend AI credits, more with attachments. Education allowances vary by region, and extra credits can't be bought on an Education plan | Most Figma MCP tools don't spend Figma AI credits, so a class session doesn't draw down individual allowances |
 | Our own rules applied and checked | Guidelines shape the output. We didn't find a built-in step that checks the result against them or reports which rule produced which choice | The skills carry indexed rulebooks. Each finding cites a rule ID, and a read-only audit runs after every write |
 | A record of what the agent changed and what a person approved | We didn't find a write receipt or approval record | The skills keep write receipts with node IDs, and decision records need a person's approval before anything is handed off |
@@ -27,7 +27,7 @@ Figma's architecture already allows for this. Figma's agent takes custom skills 
 
 In the [*Route a kit return*](https://github.com/nikbearbrown/learning-experience-design-ai-one/tree/main/module) mini-module, the decisive facts on a case card have to be identical in every format a learner might use. A prototype that quietly rephrases one fact turns the exercise into a different test. The pilot protocol treats that as a parity failure, separate from whether the learner understood the policy.
 
-So we need every learner-facing fact traced back to its source, and a check that both routes say the same thing before anyone interprets a result. Working through the MCP lets us keep the case card as the single source and verify the canvas against it. [Workshop 3](workshops/workshop-03-learning-experience-design.md) builds on this.
+So we need every learner-facing fact traced back to its source, and a check that both routes say the same thing before anyone interprets a result. Working through the MCP lets us keep the case card as the single source and verify the canvas against it. [Workshop 3](../workshops/workshop-03-learning-experience-design.md) builds on this.
 
 ## Where Make fits
 

@@ -2,7 +2,7 @@
 
 > **Teaching edition:** [Open the presenter slides, 3 breakout labs and participant handouts](delivery/index.html#workshop-03). This delivery plan supersedes the draft timing below. The shared lecture and final discussion stay in the main room.
 
-**Status:** Rough draft, December 6, 2026. Not yet run with participants. Built from [Note 3](../note-03-learning-experience-design.md) and [*Learning Experience Design (AI Plus One)*](https://github.com/nikbearbrown/learning-experience-design-ai-one): its README, chapter guide, [mini-module](https://github.com/nikbearbrown/learning-experience-design-ai-one/tree/main/module) and [pilot protocol](https://github.com/nikbearbrown/learning-experience-design-ai-one/tree/main/pilot).
+**Status:** Rough draft, December 6, 2026. Not yet run with participants. Built from [Note 3](../notes/note-03-learning-experience-design.md) and [*Learning Experience Design (AI Plus One)*](https://github.com/nikbearbrown/learning-experience-design-ai-one): its README, chapter guide, [mini-module](https://github.com/nikbearbrown/learning-experience-design-ai-one/tree/main/module) and [pilot protocol](https://github.com/nikbearbrown/learning-experience-design-ai-one/tree/main/pilot).
 
 **Summary:** A tool can help someone complete a task without teaching them how to do it. In this workshop, educators take one decision from a policy or procedure, design practice around it, and see whether a peer can apply the rule to a fresh case without coaching. Supported practice, immediate independent performance, and delayed learning are different outcomes.
 
@@ -37,7 +37,7 @@ Navigation, instructions, access and submission should be easy in both. But some
 | The user | Roughly stable across the experience | Changes during it, so support should fade as competence grows | Worked case → practice → fresh case is a fade, but the book doesn't name it as one |
 | Accessibility alternatives | Equal access to the function | Equal access to the *same judgment*. An alternate route must preserve decisive facts and the mental work (e.g. spoken rather than typed justification) | Chapter 3; pilot step 1 |
 | Starting point | User needs and pain points | Diagnose the barrier first. Sometimes the fix isn't instruction at all | Chapter 1: separate the learner's problem from your guess about it |
-| Data | Behavior analytics are standard | Activity isn't learning. Time, attempts and edit history don't show what someone learned or who authored the work | Note 3; the [Tuesday brief](../tuesday-brief.md) |
+| Data | Behavior analytics are standard | Activity isn't learning. Time, attempts and edit history don't show what someone learned or who authored the work | Note 3; the [Tuesday brief](../notes/tuesday-brief.md) |
 | AI | An agent that completes the task is a success | The same agent fails if it does the thinking the learner needed to do | Frictional and phase-gate framing in Note 3 |
 
 ## Why this matters for Figma
@@ -101,4 +101,4 @@ Prepare the case cards and fresh item before the session. Rehearse both keyboard
 
 ## Sources
 
-The linked research above distinguishes original experiments from synthesis and facilitation guidance. The [book and pilot protocol](https://github.com/nikbearbrown/learning-experience-design-ai-one) and [Note 3](../note-03-learning-experience-design.md) supply local context. This workshop adapts selected examples and checks from the companion research memo; the raw memo is not part of the repository.
+The linked research above distinguishes original experiments from synthesis and facilitation guidance. The [book and pilot protocol](https://github.com/nikbearbrown/learning-experience-design-ai-one) and [Note 3](../notes/note-03-learning-experience-design.md) supply local context. This workshop adapts selected examples and checks from the companion research memo; the raw memo is not part of the repository.

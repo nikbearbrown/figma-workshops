@@ -14,7 +14,7 @@ Professors and students design constantly — slides, figures, club websites, po
 
 Workshop 1 starts from what people already make, not from a tour of Figma. Each participant brings one artifact. A design assistant (rule-driven skills working through the Figma MCP) turns it into a few better drafts in minutes. The participant picks one, fixes what's wrong, and decides honestly whether this beat the tool they normally use.
 
-That last step is what makes it evangelism people trust. The [Tuesday brief](../tuesday-brief.md) already sets the rule: if the shared canvas doesn't improve an observable handoff or judgment compared with the usual tool, don't require it. [Note 1](../note-01-evangelism.md) makes the same case for starting from people's own work.
+That last step is what makes it evangelism people trust. The [Tuesday brief](../notes/tuesday-brief.md) already sets the rule: if the shared canvas doesn't improve an observable handoff or judgment compared with the usual tool, don't require it. [Note 1](../notes/note-01-evangelism.md) makes the same case for starting from people's own work.
 
 ## How the three workshops differ
 
@@ -93,6 +93,6 @@ A lighter version of [Workshop 2's judging card](workshop-02-design-assistant.md
 
 **Websites need an ownership plan.** Each eligible Education user can publish one Figma Sites file, with no custom domain. A club site published from one student's account is tied to that student. Before running the club lane, find out what happens to an Education-plan site when the student's eligibility ends, and give clubs a handoff or export plan. Otherwise the site disappears when its builder graduates.
 
-**Be honest about when not to use Figma.** A three-slide lab update stays in PowerPoint. A journal figure is plotted in code. A course page is edited in the LMS. Saying this out loud is what makes the rest of the pitch credible, and it matches the [use-case matrix](../use-case-matrix.md)'s advice to use the simpler tool when it wins.
+**Be honest about when not to use Figma.** A three-slide lab update stays in PowerPoint. A journal figure is plotted in code. A course page is edited in the LMS. Saying this out loud is what makes the rest of the pitch credible, and it matches the [use-case matrix](../notes/use-case-matrix.md)'s advice to use the simpler tool when it wins.
 
 **Measure return use, not applause.** A good room proves little. The evangelism question is whether people come back. Send a two-question opt-in follow-up three weeks later: did you use Figma again for something real, and what was it? That's the number to show Figma.

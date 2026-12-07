@@ -1,6 +1,6 @@
 # Three states, one decision
 
-A five-minute, account-free rehearsal for the [committee-site pilot](committee-site.md). All policy labels, sources, and proposed changes below are fictional. This is an instructor walkthrough, not a user study or a record of an actual agent run.
+A five-minute, account-free rehearsal for the [committee-site pilot](../notes/committee-site.md). All policy labels, sources, and proposed changes below are fictional. This is an instructor walkthrough, not a user study or a record of an actual agent run.
 
 **Task to read aloud:** “Find the guidance for this term. If a formal review is needed, tell me what you can do next without guessing.”
 

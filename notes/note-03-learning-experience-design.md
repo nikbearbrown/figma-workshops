@@ -6,7 +6,7 @@ A usable interface helps someone do a task now. A well-designed learning experie
 
 The private *Visible Learning x AI* draft treats Frictional and phase gates as ways to decide where assistance helps and where it does the learner's work for them. In a workshop, make that boundary visible in the design: **attempt → get feedback or a hint → explain a revision → try a fresh case without AI deciding for you.** If identifying the relevant evidence is the outcome, don't preselect it for the learner. If dragging a sticky, finding tiny type or handling a confusing login is the obstacle, remove it. Offer an equivalent keyboard/text or paper path with the same facts, open response, feedback and criteria.
 
-Let a learner record one meaningful decision using the [Frictional evidence card](workshops/frictional-evidence.md): what they expected, what happened, and what changed. Grade the reasoning and evidence, not time spent, number of attempts, or how much someone says they struggled. Don't infer learning or authorship from edit history.
+Let a learner record one meaningful decision using the [Frictional evidence card](../workshops/frictional-evidence.md): what they expected, what happened, and what changed. Grade the reasoning and evidence, not time spent, number of attempts, or how much someone says they struggled. Don't infer learning or authorship from edit history.
 
 ## Show it in Figma
 
