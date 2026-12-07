@@ -146,7 +146,8 @@ Participants pick the lane closest to their job.
 | 1:35–1:45 | Break | | |
 | 1:45–2:20 | Refine | Improve the survivor by hand and with targeted agent edits on a duplicate. Re-run the skill's audit | Refined design, audit diff |
 | 2:20–2:45 | Test again | A new partner attempts the same task cold. Record wrong turns and any hints needed | Task result |
-| 2:45–3:00 | Decide and hand off | Fill in the decision record. Engineers can hand the approved design to Claude Code or Codex. Share out: one thing the AI got wrong that you caught | Decision record, optional handoff |
+| 2:45–2:50 | Decide and hand off | Finish the decision record and optional handoff | Decision record |
+| 2:50–3:00 | Group discussion | [Shared debrief](shared-debrief.md): talk about what you built, the decisions you made, and what got in the way | No deliverable |
 
 ### The judging routine
 

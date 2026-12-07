@@ -57,7 +57,7 @@ Workshop 1 is the on-ramp. Someone who leaves with a better deck and a good expe
 | 0:30–0:50 | Draft | Make two structurally different drafts, manually or with the facilitator’s assistant |
 | 0:50–1:05 | Choose and fix | Pick one draft. Run the three-question check. Fix what fails, by hand or with targeted edits |
 | 1:05–1:20 | Compare | Put it next to the original made in their usual tool. Would you use this next time? What was faster, and what was slower? |
-| 1:20–1:30 | Share and take home | Two or three people show their before and after. Everyone leaves with their file and a one-page guide for doing it again alone |
+| 1:20–1:30 | Group discussion | [Shared debrief](shared-debrief.md): talk about what you built or tried, what worked, and what got in the way. No new work |
 
 ### The three-question check
 

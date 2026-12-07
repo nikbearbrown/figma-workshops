@@ -72,8 +72,9 @@ So the order is: [Workshop 2](workshop-02-design-assistant.md) makes tools usabl
 | 0:45–1:15 | Draft the sequence | The agent drafts attempt, feedback and reveal frames and one alternate practice case from the policy. The educator checks every fact against the case card | `use_figma` with the learning-design rulebook; reveal-gate and parity checks run |
 | 1:15–1:25 | Break | | |
 | 1:25–1:55 | Two routes | Build the paper or keyboard route from the same case card. Run the parity check across both | Canvas text compared with the case card |
-| 1:55–2:20 | Peer run | A partner works through practice, then a fresh case with no AI and no hints. Leave one field blank on purpose to test recovery | Prototype or paper. The fresh case stays out of the agent's context |
-| 2:20–2:30 | Revision memo | One observation, one change, and one independent check that would show whether the change worked | [Frictional evidence card](frictional-evidence.md) |
+| 1:55–2:15 | Peer run | A partner works through practice, then a fresh case with no AI and no hints. Leave one field blank on purpose to test recovery | Prototype or paper. The fresh case stays out of the agent's context |
+| 2:15–2:20 | Revision memo | One observation, one change, and one independent check that would show whether the change worked | [Frictional evidence card](frictional-evidence.md) |
+| 2:20–2:30 | Group discussion | [Shared debrief](shared-debrief.md): discuss what you built, what the peer run revealed, and what got in the way | No deliverable |
 
 **Default content:** the fictional [Route a kit return](https://github.com/nikbearbrown/learning-experience-design-ai-one/tree/main/module) mini-module. **Bring-your-own lane:** faculty may bring a real policy or procedure instead, following the lane structure from [Workshop 2](workshop-02-design-assistant.md), with no identifiable learner data.
 
