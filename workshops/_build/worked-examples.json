@@ -1,0 +1,21 @@
+[
+  [
+    "Headline: A finished at a higher rate; B finished more people. A: 18 of 20 (90%). B: 24 of 48 (50%). Both sentences belong in the text alternative.",
+    "Use 0–100% bars, with A 90% (18/20) and B 50% (24/48). Put 'synthetic starts and completions' below the graphic. Check the corrected denominator first.",
+    "Task-first sketch: Meeting times → Tuesday at 5 pm. Below: Join, then Contact. Compare it with a version that starts with a generic Welcome and buries times under About.",
+    "Three cards: Choose item and slot → Review → Confirmed. Duplicate the review card as Slot taken; show Choose another slot, and never show confirmation on that branch."
+  ],
+  [
+    "Sketch A: Welcome → Resources → Education accounts. Sketch B: Get an education account as a first-level task. Both are classroom drafts; labels do not establish real eligibility or URLs.",
+    "Design A: Provide Approve only to eligible reviewers. Design B: use the same screen with a read-only banner and a named ask-for-access action. Neither shows success without an actual state change.",
+    "Show rate next to volume: A 90%, 18/20; B 50%, 24/48. Add a zero-ticket card with No rate and avoid ranking it. Do not invent a time window.",
+    "Use a solid labeled line for intake → validation → review (reported in the spec), a dashed labeled line for approval → publish (planned), and a separate question about retry.",
+    "Observed: 'Local prototype ran; one task passed once.' Planned: 'Hosted deployment and additional user tests.' Use two different headings rather than different colors alone.",
+    "Menu: Resume → Settings → Quit. Quit opens a confirm/cancel overlay; Cancel returns focus to Quit. Escape from the main menu resumes. Treat these as intended states unless actually run."
+  ],
+  [
+    "Attempt card asks for a route and a reason. Cue card asks whether either condition alone can trigger inspection. Re-decision asks why the present tag does or does not settle the case. Facilitator reveals the worked answer after that.",
+    "A visual card with labeled facts and a text card use exactly the same policy, tag, latch, and box condition. Both require a route and why. The text route must not bold only the decisive fact.",
+    "Practice and fresh application are separate. Fresh response form: Route; Reason. Facilitator record: route correct 0/1; sufficient reason 0/1; assistance none or described. Score only after the learner commits."
+  ]
+]

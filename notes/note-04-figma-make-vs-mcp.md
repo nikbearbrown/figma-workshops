@@ -27,7 +27,7 @@ Figma's architecture already allows for this. Figma's agent takes custom skills 
 
 In the [*Route a kit return*](https://github.com/nikbearbrown/learning-experience-design-ai-one/tree/main/module) mini-module, the decisive facts on a case card have to be identical in every format a learner might use. A prototype that quietly rephrases one fact turns the exercise into a different test. The pilot protocol treats that as a parity failure, separate from whether the learner understood the policy.
 
-So we need every learner-facing fact traced back to its source, and a check that both routes say the same thing before anyone interprets a result. Working through the MCP lets us keep the case card as the single source and verify the canvas against it. [Workshop 3](../workshops/workshop-03-learning-experience-design.md) builds on this.
+So we need every learner-facing fact traced back to its source, and a check that both routes say the same thing before anyone interprets a result. Working through the MCP lets us keep the case card as the single source and verify the canvas against it. [Workshop 3](../workshops/03-learning-experience-design/notes/overview.md) builds on this.
 
 ## Where Make fits
 
