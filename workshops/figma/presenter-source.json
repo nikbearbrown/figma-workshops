@@ -1,0 +1,209 @@
+[
+  [
+    "01 • Educators and students",
+    [
+      [
+        "DESIGN YOU ALREADY DO",
+        "Make the next action obvious.",
+        [
+          "Lecture → one guided lab → group discussion.",
+          "Choose a slide, chart, site, or project interface."
+        ],
+        "Ask participants to name what they last made and what its audience needed.",
+        1
+      ],
+      [
+        "EVERYDAY DESIGN",
+        "A percentage needs its denominator.",
+        [
+          "BEFORE   60% · count not shown",
+          "AFTER   24 of 48 · 50% · corrected synthetic data"
+        ],
+        "Show how B's denominator changes the takeaway. Compare 24/40 and 24/48."
+      ],
+      [
+        "FIRST-CLICK TEST",
+        "Same resources, different grouping.",
+        [
+          "By office: Committees / Teaching Support / Student Services",
+          "By task: Find AI guidance / Get an education account / Attend a workshop"
+        ],
+        "Ask for a first click before showing the intended route."
+      ],
+      [
+        "WORKFLOW",
+        "Where Figma, MCP, and Make fit.",
+        [
+          "Figma Design: structure and inspect the editable frame.",
+          "Assistant + MCP: scope an edit. Make: try a clickable flow."
+        ],
+        "Show the design frame and the Make prototype as separate deliverables. Share an editable copy only with permission."
+      ],
+      [
+        "ACCESS",
+        "Prepare the account, not during class.",
+        [
+          "Apply through Figma for Education; complete verification in advance.",
+          "Check client, seat, permissions, and credit access. Sketch if blocked."
+        ],
+        "Northeastern experience: try @northeastern.edu before the shorter alias; no guarantee."
+      ],
+      [
+        "BREAKOUT",
+        "Pick one thing you already make.",
+        [
+          "Slides · Data visualization · Club/portfolio site · Project UX",
+          "Run the prompt with the lead. Test one task. Save the result or blocker."
+        ],
+        "Open the matching lab and handout. Use 60 min standard or 30 min compact."
+      ],
+      [
+        "DEBRIEF",
+        "Show what changed.",
+        [
+          "What did the first reader notice?",
+          "What would you keep over your usual tool?"
+        ],
+        "Return for the last ten minutes. No new build."
+      ]
+    ]
+  ],
+  [
+    "02 • Design assistant for any job",
+    [
+      [
+        "DESIGN WITH REAL CONSTRAINTS",
+        "Make alternatives you can test.",
+        [
+          "Claim, audience, failure case: name all three.",
+          "The goal is a defensible change, not a prettier first draft."
+        ],
+        "Use the supplied app, site, diagram, slides, chart, or game case.",
+        1
+      ],
+      [
+        "REDESIGN",
+        "A result screen must survive failure.",
+        [
+          "Eligible reviewer: Approve pending request.",
+          "Read-only user: See status, then ask for access. No false success."
+        ],
+        "Ask how a person knows approval did not happen."
+      ],
+      [
+        "DESIGN CONTEXT",
+        "Scope the assistant’s edit.",
+        [
+          "Give one named frame, the task, and the rule.",
+          "Ask for two different structures. Keep source files out of scope."
+        ],
+        "Show duplicate and original. Use a prepared comparison if permissions fail."
+      ],
+      [
+        "WORKFLOW",
+        "Try the same task in two tools.",
+        [
+          "MCP: manipulate editable design layers in a permitted file.",
+          "Make: exercise the flow and refusal state as an interactive prototype."
+        ],
+        "Do not claim the prototype is deployed or that permissions are enforced server-side."
+      ],
+      [
+        "ACCESS",
+        "Check setup before the workshop.",
+        [
+          "Apply for Education if eligible; verify the client and file permission.",
+          "No account changes in the room. Use a handout or paper route."
+        ],
+        "Show what a supported connection can do, without promising quota or installation."
+      ],
+      [
+        "BREAKOUT",
+        "Defend a choice that changes behavior.",
+        [
+          "Website · Internal tool · Dashboard · System diagram · Slides · Game UI",
+          "Build or revise one frame, run a peer check, save your result."
+        ],
+        "Accept one scoped edit in compact mode. Keep the observed result."
+      ],
+      [
+        "DEBRIEF",
+        "What changed after the check?",
+        [
+          "Name the alternative you rejected.",
+          "Show the failed test or the evidence that changed your choice."
+        ],
+        "Return for ten minutes. No additional build."
+      ]
+    ]
+  ],
+  [
+    "03 • Learning experience design",
+    [
+      [
+        "DESIGN FOR LEARNING",
+        "Don’t do the learner’s thinking.",
+        [
+          "Practice is supported; fresh application is checked separately.",
+          "Make the interface easy without giving away the target decision."
+        ],
+        "A correct supported practice response is not proof of skill or retention.",
+        1
+      ],
+      [
+        "WORKED CONTRAST",
+        "Reveal the route, or ask for a reason?",
+        [
+          "ANSWER FIRST: the interface supplies the verdict.",
+          "REASON FIRST: learner commits → cue → decides again → sees answer."
+        ],
+        "Have participants predict first. Do not reveal the fresh case in the main room."
+      ],
+      [
+        "ACCESS PARITY",
+        "Change the route, not the thinking.",
+        [
+          "Match facts, task, and response demand.",
+          "A text version must not accidentally highlight the decisive clue."
+        ],
+        "Ask what the learner must still infer. Alternate formats must preserve the demand."
+      ],
+      [
+        "WORKFLOW",
+        "Prototype the gate; test it by hand.",
+        [
+          "MCP: inspect editable practice frames and a documented rule.",
+          "Make: exercise blank response, cue, revision, and reveal."
+        ],
+        "Use fictional examples only. An AI tool must not answer during the fresh case."
+      ],
+      [
+        "ACCESS",
+        "Make the exercise work without tools.",
+        [
+          "Prepare your Figma account and MCP access before class.",
+          "Use four cards and an instructor-held answer if the connection is unavailable."
+        ],
+        "Education setup is optional during class. Human checks are mandatory."
+      ],
+      [
+        "BREAKOUT",
+        "Choose one part of the teaching design.",
+        [
+          "Practice and feedback · Accessible equivalent route · Fresh-case evaluation",
+          "Save the artifact and check. Keep names and raw learner logs out."
+        ],
+        "Evaluate route and reason separately after the learner commits."
+      ],
+      [
+        "DEBRIEF",
+        "What can the fresh case show?",
+        [
+          "One new case checks immediate application.",
+          "It does not establish learning gains, causal effects, or retention."
+        ],
+        "Discuss one design change per group. No additional exercise."
+      ]
+    ]
+  ]
+]

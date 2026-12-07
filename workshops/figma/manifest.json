@@ -1,0 +1,56 @@
+[
+  {
+    "workshop": "01-educators-and-students",
+    "slides": "https://www.figma.com/slides/mBdfHW0MI2NcGFb42Vf77l?node-id=2-2",
+    "design": [
+      [
+        "Evidence before polish",
+        "https://www.figma.com/design/G8D7JNxV0Iulz5NRH4duIN?node-id=1-2",
+        "evidence-before-polish-neu.svg"
+      ],
+      [
+        "First click",
+        "https://www.figma.com/design/G8D7JNxV0Iulz5NRH4duIN?node-id=1-27",
+        "first-click-neu.svg"
+      ]
+    ],
+    "figjam": "https://www.figma.com/board/K4F7TFjo7nvhKu1o7WU2iD",
+    "slide_count": 7
+  },
+  {
+    "workshop": "02-design-assistant",
+    "slides": "https://www.figma.com/slides/mBdfHW0MI2NcGFb42Vf77l?node-id=2-80",
+    "design": [
+      [
+        "Design under constraints",
+        "https://www.figma.com/design/G8D7JNxV0Iulz5NRH4duIN?node-id=1-45",
+        "design-under-constraints-neu.svg"
+      ],
+      [
+        "Scope the handoff",
+        "https://www.figma.com/design/G8D7JNxV0Iulz5NRH4duIN?node-id=1-63",
+        "scope-the-handoff-neu.svg"
+      ]
+    ],
+    "figjam": "https://www.figma.com/board/K4F7TFjo7nvhKu1o7WU2iD",
+    "slide_count": 7
+  },
+  {
+    "workshop": "03-learning-experience-design",
+    "slides": "https://www.figma.com/slides/mBdfHW0MI2NcGFb42Vf77l?node-id=2-157",
+    "design": [
+      [
+        "Learn by deciding",
+        "https://www.figma.com/design/G8D7JNxV0Iulz5NRH4duIN?node-id=1-81",
+        "learn-by-deciding-neu.svg"
+      ],
+      [
+        "Evaluate separately",
+        "https://www.figma.com/design/G8D7JNxV0Iulz5NRH4duIN?node-id=1-103",
+        "evaluate-separately-neu.svg"
+      ]
+    ],
+    "figjam": "https://www.figma.com/board/K4F7TFjo7nvhKu1o7WU2iD",
+    "slide_count": 7
+  }
+]

@@ -28,6 +28,6 @@ Near the end of the lab broadcast: “Save your output, check and revision or bl
 
 Build a practice experience that leaves the target decision to the learner, then see what they can do on a fresh case.
 
-Open the [lecture](../slides/lecture.html), then use the [track list](../README.md#breakout-tracks). Choose one room lead per track, share the corresponding handout, and use its worked example to rehearse before class.
+Open the [lecture](../slides/week-03-learning-experience-design-neu.html), then use the [track list](../README.md#breakout-tracks). Choose one room lead per track, share the corresponding handout, and use its worked example to rehearse before class.
 
 At the end of the breakout, each participant hands in a result, check, and revision or blocker using the agreed private submission channel.

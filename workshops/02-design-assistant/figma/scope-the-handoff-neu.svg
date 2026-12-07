@@ -1,0 +1,20 @@
+<svg width="1280" height="760" viewBox="0 0 1280 760" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="1280" height="760" fill="#F3F2F0"/>
+<rect width="1280" height="12" fill="#C8102E"/>
+<text fill="#A50C25" style="white-space: pre" xml:space="preserve" font-family="Lato" font-size="21" font-weight="bold" letter-spacing="0em"><tspan x="64" y="69.627">WORKSHOP 02 / SCOPE THE HANDOFF</tspan></text>
+<text fill="#151515" style="white-space: pre" xml:space="preserve" font-family="Lato" font-size="55" font-weight="bold" letter-spacing="0em"><tspan x="62" y="148.285">What is supported, and what is planned?</tspan></text>
+<text fill="#545454" style="white-space: pre" xml:space="preserve" font-family="Lato" font-size="25" letter-spacing="0em"><tspan x="65" y="201.675">Synthetic specification &#x2022; Trace each edge to an identified source.</tspan></text>
+<rect x="64" y="274" width="370.667" height="310" fill="white"/>
+<rect x="64" y="274" width="370.667" height="7" fill="#C8102E"/>
+<text fill="#A50C25" style="white-space: pre" xml:space="preserve" font-family="Lato" font-size="22" font-weight="bold" letter-spacing="0em"><tspan x="85" y="322.514">REPORTED IN THE SPEC</tspan></text>
+<text fill="#151515" style="white-space: pre" xml:space="preserve" font-family="Lato" font-size="27" font-weight="bold" letter-spacing="0em"><tspan x="85" y="386.449">Intake &#x2192; format validation </tspan><tspan x="85" y="418.449">&#x2192; review</tspan></text>
+<rect x="454.667" y="274" width="370.667" height="310" fill="white"/>
+<rect x="454.667" y="274" width="370.667" height="7" fill="#545454"/>
+<text fill="#A50C25" style="white-space: pre" xml:space="preserve" font-family="Lato" font-size="22" font-weight="bold" letter-spacing="0em"><tspan x="475.667" y="322.514">PLANNED</tspan></text>
+<text fill="#151515" style="white-space: pre" xml:space="preserve" font-family="Lato" font-size="27" font-weight="bold" letter-spacing="0em"><tspan x="475.667" y="386.449">Reviewer approval &#x2192; </tspan><tspan x="475.667" y="418.449">publish</tspan></text>
+<rect x="845.333" y="274" width="370.667" height="310" fill="white"/>
+<rect x="845.333" y="274" width="370.667" height="7" fill="#545454"/>
+<text fill="#A50C25" style="white-space: pre" xml:space="preserve" font-family="Lato" font-size="22" font-weight="bold" letter-spacing="0em"><tspan x="866.333" y="322.514">UNKNOWN</tspan></text>
+<text fill="#151515" style="white-space: pre" xml:space="preserve" font-family="Lato" font-size="27" font-weight="bold" letter-spacing="0em"><tspan x="866.333" y="386.449">What happens after invalid </tspan><tspan x="866.333" y="418.449">input?</tspan></text>
+<text fill="#545454" style="white-space: pre" xml:space="preserve" font-family="Lato" font-size="16" font-weight="bold" letter-spacing="0em"><tspan x="64" y="723.692">NORTHEASTERN UNIVERSITY  /  COLLEGE OF ENGINEERING  &#xb7;  EDITABLE TEACHING SPECIMEN</tspan></text>
+</svg>

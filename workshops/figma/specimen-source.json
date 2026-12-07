@@ -1,0 +1,62 @@
+[
+  [
+    "01",
+    "Evidence before polish",
+    "Completion rates need denominators",
+    "Corrected synthetic example • Source: completion-rates-corrected.csv",
+    []
+  ],
+  [
+    "01",
+    "First click",
+    "Two homepage structures",
+    "Same fictional resources; compare where a newcomer starts.",
+    [
+      "BY OFFICE|Committee resources|Teaching support|Student services",
+      "BY TASK|Find AI guidance|Get an education account|Attend a workshop"
+    ]
+  ],
+  [
+    "02",
+    "Design under constraints",
+    "The permission state is part of the design",
+    "Fictional approval queue • Do not imply success without an actual state change.",
+    [
+      "ELIGIBLE REVIEWER|Request 024 · Pending|Review details|Approve request",
+      "READ-ONLY VIEW|Request 024 · Pending|You can review but cannot approve.|Ask for access"
+    ]
+  ],
+  [
+    "02",
+    "Scope the handoff",
+    "What is supported, and what is planned?",
+    "Synthetic specification • Trace each edge to an identified source.",
+    [
+      "REPORTED IN THE SPEC|Intake → format validation → review",
+      "PLANNED|Reviewer approval → publish",
+      "UNKNOWN|What happens after invalid input?"
+    ]
+  ],
+  [
+    "03",
+    "Learn by deciding",
+    "Cue before verdict",
+    "Fictional kit-return practice • The fresh case is separate.",
+    [
+      "01  ATTEMPT|Choose a route and write why.",
+      "02  CUE|Which rule applies? No answer yet.",
+      "03  REVISE|Keep or change your route and reason.",
+      "04  REVEAL|Compare with the worked answer."
+    ]
+  ],
+  [
+    "03",
+    "Evaluate separately",
+    "Make the fresh check smaller and clearer",
+    "Same policy available; no live hints, AI recommendations, or coaching.",
+    [
+      "SUPPORTED PRACTICE|Attempt with a cue and revision.|Record the practice behavior.",
+      "FRESH CASE|New situation, same reasoning demand.|Score route and reason separately."
+    ]
+  ]
+]

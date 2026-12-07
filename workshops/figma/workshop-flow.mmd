@@ -1,0 +1,12 @@
+flowchart LR
+A(["Shared lecture: task and context"]) --> B{"Choose one staffed breakout"}
+B -->|"Workshop 1"| C["Improve a slide, chart, site, or interface"]
+B -->|"Workshop 2"| D["Compare and test a design under constraints"]
+B -->|"Workshop 3"| E["Design practice and check a fresh case"]
+C --> F["Peer check and revise"]
+D --> F
+E --> F
+F --> G["Save artifact, check, and revision or blocker"]
+G --> H(["Rejoin for the final discussion"])
+classDef accent fill:#C8102E,color:#FFFFFF,stroke:#A50C25
+class A,H accent

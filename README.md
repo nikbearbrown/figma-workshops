@@ -15,6 +15,10 @@ Three Northeastern-branded workshop drafts for people who design as part of anot
 Open a workshop folder on GitHub to review its outline. After downloading or cloning, open that workshop’s `index.html` in a browser to present the slides. The workshops are teaching drafts, not reports of participant outcomes.
 
 
+## Built in Figma
+
+[Open the public Figma materials and source exports](workshops/figma/README.md). Each workshop folder also links directly to its native Slides section and design specimens.
+
 ## Related skills
 
 These are optional companion tools, not installed automatically. Live Figma actions need a supported client, the relevant tool access, and permission on the file.

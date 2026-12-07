@@ -1,0 +1,20 @@
+<svg width="1280" height="760" viewBox="0 0 1280 760" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="1280" height="760" fill="#F3F2F0"/>
+<rect width="1280" height="12" fill="#C8102E"/>
+<text fill="#A50C25" style="white-space: pre" xml:space="preserve" font-family="Lato" font-size="21" font-weight="bold" letter-spacing="0em"><tspan x="64" y="69.627">WORKSHOP 02 / DESIGN UNDER CONSTRAINTS</tspan></text>
+<text fill="#151515" style="white-space: pre" xml:space="preserve" font-family="Lato" font-size="55" font-weight="bold" letter-spacing="0em"><tspan x="62" y="148.285">The permission state is part of the design</tspan></text>
+<text fill="#545454" style="white-space: pre" xml:space="preserve" font-family="Lato" font-size="25" letter-spacing="0em"><tspan x="65" y="201.675">Fictional approval queue &#x2022; Do not imply success without an actual state change.</tspan></text>
+<rect x="64" y="274" width="566" height="310" fill="white"/>
+<rect x="64" y="274" width="566" height="7" fill="#C8102E"/>
+<text fill="#A50C25" style="white-space: pre" xml:space="preserve" font-family="Lato" font-size="22" font-weight="bold" letter-spacing="0em"><tspan x="85" y="322.514">ELIGIBLE REVIEWER</tspan></text>
+<text fill="#151515" style="white-space: pre" xml:space="preserve" font-family="Lato" font-size="27" font-weight="bold" letter-spacing="0em"><tspan x="85" y="386.449">Request 024 &#xb7; Pending</tspan></text>
+<text fill="#151515" style="white-space: pre" xml:space="preserve" font-family="Lato" font-size="27" letter-spacing="0em"><tspan x="85" y="448.449">Review details</tspan></text>
+<text fill="#151515" style="white-space: pre" xml:space="preserve" font-family="Lato" font-size="27" letter-spacing="0em"><tspan x="85" y="510.449">Approve request</tspan></text>
+<rect x="650" y="274" width="566" height="310" fill="white"/>
+<rect x="650" y="274" width="566" height="7" fill="#545454"/>
+<text fill="#A50C25" style="white-space: pre" xml:space="preserve" font-family="Lato" font-size="22" font-weight="bold" letter-spacing="0em"><tspan x="671" y="322.514">READ-ONLY VIEW</tspan></text>
+<text fill="#151515" style="white-space: pre" xml:space="preserve" font-family="Lato" font-size="27" font-weight="bold" letter-spacing="0em"><tspan x="671" y="386.449">Request 024 &#xb7; Pending</tspan></text>
+<text fill="#151515" style="white-space: pre" xml:space="preserve" font-family="Lato" font-size="27" letter-spacing="0em"><tspan x="671" y="448.449">You can review but cannot approve.</tspan></text>
+<text fill="#151515" style="white-space: pre" xml:space="preserve" font-family="Lato" font-size="27" letter-spacing="0em"><tspan x="671" y="510.449">Ask for access</tspan></text>
+<text fill="#545454" style="white-space: pre" xml:space="preserve" font-family="Lato" font-size="16" font-weight="bold" letter-spacing="0em"><tspan x="64" y="723.692">NORTHEASTERN UNIVERSITY  /  COLLEGE OF ENGINEERING  &#xb7;  EDITABLE TEACHING SPECIMEN</tspan></text>
+</svg>

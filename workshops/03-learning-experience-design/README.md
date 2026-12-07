@@ -8,9 +8,11 @@ To teach from a downloaded copy, open [index.html](index.html) in a browser. It 
 
 | Session | Standard | Compact | What happens |
 | --- | --- | --- | --- |
-| Main-room lecture | 0–20 min | 0–20 min | Everyday design work, Figma, MCP, Education and Make. [Presenter slides](slides/lecture.html). |
+| Main-room lecture | 0–20 min | 0–20 min | Everyday design work, Figma, MCP, Education and Make. [Presenter slides](slides/week-03-learning-experience-design-neu.html). |
 | Guided breakout | 20–80 min | 20–50 min | One room lead demos while everyone follows the handout. Shorten only this block. |
 | Final discussion | 80–90 min | 50–60 min | One example per room; compare what people made and checked. No new work. |
+
+[Native Figma versions and exports](figma/README.md) complement the HTML teaching deck and handouts.
 
 ## Breakout tracks
 
@@ -18,9 +20,9 @@ Choose one track. The room lead demonstrates, participants run the same prompts 
 
 | Track | Room lead | Participant |
 | --- | --- | --- |
-| Practice and feedback | [Lab deck](labs/feedback.html) · [Worked example](labs/feedback.md) | [Follow-along handout](handouts/feedback.html) |
-| Accessible equivalent route | [Lab deck](labs/access.html) · [Worked example](labs/access.md) | [Follow-along handout](handouts/access.html) |
-| Fresh-case evaluation | [Lab deck](labs/evaluation.html) · [Worked example](labs/evaluation.md) | [Follow-along handout](handouts/evaluation.html) |
+| Practice and feedback | [Lab deck](labs/week-03-feedback-neu.html) · [Worked example](labs/feedback.md) | [Follow-along handout](handouts/feedback.html) |
+| Accessible equivalent route | [Lab deck](labs/week-03-access-neu.html) · [Worked example](labs/access.md) | [Follow-along handout](handouts/access.html) |
+| Fresh-case evaluation | [Lab deck](labs/week-03-evaluation-neu.html) · [Worked example](labs/evaluation.md) | [Follow-along handout](handouts/evaluation.html) |
 
 ## Notes and preparation
 

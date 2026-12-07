@@ -111,13 +111,15 @@ for i,(n,title,why,doc,tracks) in enumerate(W):
  for key in ('shared-opening.md','shared-debrief.md'):setfile('notes/'+key,(P/'source'/key).read_text())
  local_overview=(dest/'notes/overview.md')
  assert local_overview.is_file()
+ deckName='week-'+n+'-'+folders[i].split('-',1)[1]+'-neu.html'
+
  setfile('notes/facilitator.md',files['facilitator.md']+
-  '\n## This workshop\n\n'+why+'\n\nOpen the [lecture](../slides/lecture.html), then use the [track list](../README.md#breakout-tracks). '
+  '\n## This workshop\n\n'+why+'\n\nOpen the [lecture](../slides/'+deckName+'), then use the [track list](../README.md#breakout-tracks). '
   'Choose one room lead per track, share the corresponding handout, and use its worked example to rehearse before class.\n\n'
   'At the end of the breakout, each participant hands in a result, check, and revision or blocker using the agreed private submission channel.\n')
  openhtml=files[f'lectures/{n}.html']
  for slug, *_ in tracks:openhtml=openhtml.replace(f'../handouts/{n}-{slug}.html',f'../handouts/{slug}.html')
- setfile('slides/lecture.html',openhtml)
+ setfile('slides/'+deckName,openhtml)
  lit=[];mrows=[]
  for j,(slug,label,starter,draft,rev,check,result,skill) in enumerate(tracks):
   key=f'{n}-{slug}.html'
@@ -126,15 +128,15 @@ for i,(n,title,why,doc,tracks) in enumerate(W):
   t=t.replace('../handouts/'+key,'../handouts/'+slug+'.html').replace('../../workshop-03-kit-return-lab.md','../notes/kit-return-lab.md').replace('../../workshop-03-facilitator.md','../notes/learning-facilitator.md')
   t=t.replace('../../completion-rates-', '../starters/completion-rates-')
   t=t.replace('Participant handout</a></p>','Participant handout</a> · <a href="'+slug+'.md">Worked example and check</a></p>')
-  setfile('labs/'+slug+'.html',t)
+  setfile('labs/week-'+n+'-'+slug+'-neu.html',t)
   t=files['handouts/'+key].replace('../../completion-rates-','../starters/completion-rates-').replace('../../workshop-03-kit-return-lab.md','../notes/kit-return-lab.md')
   setfile('handouts/'+slug+'.html',t)
-  lit.append(f'<li><strong>{e(label)}</strong>: {a("labs/"+slug+".html","Room-lead slides")} · {a("handouts/"+slug+".html","Participant handout")}</li>')
-  mrows.append(f'| {label} | [Lab deck](labs/{slug}.html) · [Worked example](labs/{slug}.md) | [Follow-along handout](handouts/{slug}.html) |')
+  lit.append(f'<li><strong>{e(label)}</strong>: {a("labs/week-"+n+"-"+slug+"-neu.html","Room-lead slides")} · {a("handouts/"+slug+".html","Participant handout")}</li>')
+  mrows.append(f'| {label} | [Lab deck](labs/week-{n}-{slug}-neu.html) · [Worked example](labs/{slug}.md) | [Follow-along handout](handouts/{slug}.html) |')
  if n=='01':
   for f in ('completion-rates-initial.csv','completion-rates-corrected.csv'):setfile('starters/'+f,(S/f).read_bytes())
  head='<header class="slide dark" style="min-height:0">'+p('Northeastern University · College of Engineering','kicker')+f'<h1>{e(title)}</h1>'+p(why,'intro')+p('90 minutes standard or 60 minutes compact. One shared lecture, one guided breakout per person, then a whole-group discussion.')+'</header>'
- sec='<article class="slide"><h2>Teach the workshop</h2><p>'+a('slides/lecture.html','Open the presenter deck')+' · '+a('notes/facilitator.md','Facilitator notes')+' · '+a('README.md','Course overview')+'</p><h2>Breakout tracks</h2><ul>'+''.join(lit)+'</ul><h2>Final discussion</h2>'+p('Come back to the main room. Share one result, check, revision, or blocker from each room. No new build.')+'</article>'
+ sec='<article class="slide"><h2>Teach the workshop</h2><p>'+a('slides/'+deckName,'Open the presenter deck')+' · '+a('notes/facilitator.md','Facilitator notes')+' · '+a('README.md','Course overview')+'</p><p>'+a('figma/README.md','Native Figma versions and exports')+'</p><h2>Breakout tracks</h2><ul>'+''.join(lit)+'</ul><h2>Final discussion</h2>'+p('Come back to the main room. Share one result, check, revision, or blocker from each room. No new build.')+'</article>'
  setfile('index.html',page(title,head+sec,depth=0))
  extra03='\nFor room leads: [kit-return lab](notes/kit-return-lab.md) and [separate facilitator key](notes/learning-facilitator.md). Do not show the key or fresh case early.\n' if n=='03' else ''
  setfile('README.md',f"""# Workshop {n}: {title}
@@ -147,9 +149,11 @@ To teach from a downloaded copy, open [index.html](index.html) in a browser. It 
 
 | Session | Standard | Compact | What happens |
 | --- | --- | --- | --- |
-| Main-room lecture | 0–20 min | 0–20 min | Everyday design work, Figma, MCP, Education and Make. [Presenter slides](slides/lecture.html). |
+| Main-room lecture | 0–20 min | 0–20 min | Everyday design work, Figma, MCP, Education and Make. [Presenter slides](slides/{deckName}). |
 | Guided breakout | 20–80 min | 20–50 min | One room lead demos while everyone follows the handout. Shorten only this block. |
 | Final discussion | 80–90 min | 50–60 min | One example per room; compare what people made and checked. No new work. |
+
+[Native Figma versions and exports](figma/README.md) complement the HTML teaching deck and handouts.
 
 ## Breakout tracks
 

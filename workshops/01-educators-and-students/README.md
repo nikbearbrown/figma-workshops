@@ -8,9 +8,11 @@ To teach from a downloaded copy, open [index.html](index.html) in a browser. It 
 
 | Session | Standard | Compact | What happens |
 | --- | --- | --- | --- |
-| Main-room lecture | 0–20 min | 0–20 min | Everyday design work, Figma, MCP, Education and Make. [Presenter slides](slides/lecture.html). |
+| Main-room lecture | 0–20 min | 0–20 min | Everyday design work, Figma, MCP, Education and Make. [Presenter slides](slides/week-01-educators-and-students-neu.html). |
 | Guided breakout | 20–80 min | 20–50 min | One room lead demos while everyone follows the handout. Shorten only this block. |
 | Final discussion | 80–90 min | 50–60 min | One example per room; compare what people made and checked. No new work. |
+
+[Native Figma versions and exports](figma/README.md) complement the HTML teaching deck and handouts.
 
 ## Breakout tracks
 
@@ -18,10 +20,10 @@ Choose one track. The room lead demonstrates, participants run the same prompts 
 
 | Track | Room lead | Participant |
 | --- | --- | --- |
-| Slides | [Lab deck](labs/slides.html) · [Worked example](labs/slides.md) | [Follow-along handout](handouts/slides.html) |
-| Data visualization | [Lab deck](labs/data-visualization.html) · [Worked example](labs/data-visualization.md) | [Follow-along handout](handouts/data-visualization.html) |
-| Club or portfolio website | [Lab deck](labs/website.html) · [Worked example](labs/website.md) | [Follow-along handout](handouts/website.html) |
-| Project UX/UI outline | [Lab deck](labs/project-ux.html) · [Worked example](labs/project-ux.md) | [Follow-along handout](handouts/project-ux.html) |
+| Slides | [Lab deck](labs/week-01-slides-neu.html) · [Worked example](labs/slides.md) | [Follow-along handout](handouts/slides.html) |
+| Data visualization | [Lab deck](labs/week-01-data-visualization-neu.html) · [Worked example](labs/data-visualization.md) | [Follow-along handout](handouts/data-visualization.html) |
+| Club or portfolio website | [Lab deck](labs/week-01-website-neu.html) · [Worked example](labs/website.md) | [Follow-along handout](handouts/website.html) |
+| Project UX/UI outline | [Lab deck](labs/week-01-project-ux-neu.html) · [Worked example](labs/project-ux.md) | [Follow-along handout](handouts/project-ux.html) |
 
 ## Notes and preparation
 

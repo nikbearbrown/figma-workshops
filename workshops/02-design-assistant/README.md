@@ -8,9 +8,11 @@ To teach from a downloaded copy, open [index.html](index.html) in a browser. It 
 
 | Session | Standard | Compact | What happens |
 | --- | --- | --- | --- |
-| Main-room lecture | 0–20 min | 0–20 min | Everyday design work, Figma, MCP, Education and Make. [Presenter slides](slides/lecture.html). |
+| Main-room lecture | 0–20 min | 0–20 min | Everyday design work, Figma, MCP, Education and Make. [Presenter slides](slides/week-02-design-assistant-neu.html). |
 | Guided breakout | 20–80 min | 20–50 min | One room lead demos while everyone follows the handout. Shorten only this block. |
 | Final discussion | 80–90 min | 50–60 min | One example per room; compare what people made and checked. No new work. |
+
+[Native Figma versions and exports](figma/README.md) complement the HTML teaching deck and handouts.
 
 ## Breakout tracks
 
@@ -18,12 +20,12 @@ Choose one track. The room lead demonstrates, participants run the same prompts 
 
 | Track | Room lead | Participant |
 | --- | --- | --- |
-| Website | [Lab deck](labs/website.html) · [Worked example](labs/website.md) | [Follow-along handout](handouts/website.html) |
-| App or internal tool | [Lab deck](labs/internal-tool.html) · [Worked example](labs/internal-tool.md) | [Follow-along handout](handouts/internal-tool.html) |
-| Dashboard or data visualization | [Lab deck](labs/dashboard.html) · [Worked example](labs/dashboard.md) | [Follow-along handout](handouts/dashboard.html) |
-| System or agent diagram | [Lab deck](labs/system-diagram.html) · [Worked example](labs/system-diagram.md) | [Follow-along handout](handouts/system-diagram.html) |
-| Slides | [Lab deck](labs/slides.html) · [Worked example](labs/slides.md) | [Follow-along handout](handouts/slides.html) |
-| Game UI | [Lab deck](labs/game-ui.html) · [Worked example](labs/game-ui.md) | [Follow-along handout](handouts/game-ui.html) |
+| Website | [Lab deck](labs/week-02-website-neu.html) · [Worked example](labs/website.md) | [Follow-along handout](handouts/website.html) |
+| App or internal tool | [Lab deck](labs/week-02-internal-tool-neu.html) · [Worked example](labs/internal-tool.md) | [Follow-along handout](handouts/internal-tool.html) |
+| Dashboard or data visualization | [Lab deck](labs/week-02-dashboard-neu.html) · [Worked example](labs/dashboard.md) | [Follow-along handout](handouts/dashboard.html) |
+| System or agent diagram | [Lab deck](labs/week-02-system-diagram-neu.html) · [Worked example](labs/system-diagram.md) | [Follow-along handout](handouts/system-diagram.html) |
+| Slides | [Lab deck](labs/week-02-slides-neu.html) · [Worked example](labs/slides.md) | [Follow-along handout](handouts/slides.html) |
+| Game UI | [Lab deck](labs/week-02-game-ui-neu.html) · [Worked example](labs/game-ui.md) | [Follow-along handout](handouts/game-ui.html) |
 
 ## Notes and preparation
 
