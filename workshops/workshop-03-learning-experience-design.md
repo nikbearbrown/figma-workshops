@@ -1,5 +1,7 @@
 # Workshop 3: Design for learning, not just for use
 
+> **Teaching edition:** [Open the presenter slides, 3 breakout labs and participant handouts](delivery/index.html#workshop-03). This delivery plan supersedes the draft timing below. The shared lecture and final discussion stay in the main room.
+
 **Status:** Rough draft, December 6, 2026. Not yet run with participants. Built from [Note 3](../note-03-learning-experience-design.md) and [*Learning Experience Design (AI Plus One)*](https://github.com/nikbearbrown/learning-experience-design-ai-one): its README, chapter guide, [mini-module](https://github.com/nikbearbrown/learning-experience-design-ai-one/tree/main/module) and [pilot protocol](https://github.com/nikbearbrown/learning-experience-design-ai-one/tree/main/pilot).
 
 **Summary:** A tool can help someone complete a task without teaching them how to do it. In this workshop, educators take one decision from a policy or procedure, design practice around it, and see whether a peer can apply the rule to a fresh case without coaching. Supported practice, immediate independent performance, and delayed learning are different outcomes.

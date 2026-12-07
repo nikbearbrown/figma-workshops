@@ -1,5 +1,7 @@
 # Workshop materials
 
+**Teaching edition:** [Open the instructor kit](delivery/index.html) for the three Northeastern-branded lectures and guided breakout labs. Each workshop is 90 minutes or 60 minutes with a shorter lab.
+
 **Format:** Every workshop is 90 minutes by default, with a 60-minute compact version. Both keep the same 20-minute opening and 10-minute debrief; only the hands-on middle changes.
 
 All three workshops use the same [20-minute opening](shared-opening.md): ten minutes on everyday design work, then ten on Figma, MCP, Education access, and Figma Make. The workshop-specific work starts at minute 20. The final ten minutes are a [shared group debrief](shared-debrief.md), not another exercise.

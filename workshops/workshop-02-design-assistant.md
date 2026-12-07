@@ -1,5 +1,7 @@
 # Workshop 2: Figma as a design assistant for any job
 
+> **Teaching edition:** [Open the presenter slides, 6 breakout labs and participant handouts](delivery/index.html#workshop-02). This delivery plan supersedes the draft timing below. The shared lecture and final discussion stay in the main room.
+
 **Status:** Rough draft, December 6, 2026. AI readiness for STEM and non-design work. Not yet run with participants.
 
 **Summary:** Most tools are built by people who aren't designers, and a tool that works but can't be understood doesn't get used. In this workshop a non-designer brings a real system, gets several structurally different first drafts from rule-driven skills working through the Figma MCP, then does the part that can't be delegated: testing each draft against a real task, cutting what fails, refining one, and writing down why. Judgment is what's practiced and graded, not polish.

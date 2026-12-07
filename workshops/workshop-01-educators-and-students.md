@@ -1,5 +1,7 @@
 # Workshop 1: Figma for educators and students
 
+> **Teaching edition:** [Open the presenter slides, 4 breakout labs and participant handouts](delivery/index.html#workshop-01). This delivery plan supersedes the draft timing below. The shared lecture and final discussion stay in the main room.
+
 **Status:** Rough draft, December 6, 2026. Evangelism through the design assistant. Not yet run with participants.
 
 **Summary:** Professors and students design all the time (slides, figures, posters, club websites, portfolios, class-project interfaces) without calling it design or being taught it. In 90 minutes, each participant brings one thing they made this semester, a design assistant working through the Figma MCP turns it into a few better drafts, and they pick one, fix what fails, and decide honestly whether it beat their usual tool. It is the on-ramp to Workshops 2 and 3, and its success measure is whether people come back, not applause.

@@ -1,5 +1,7 @@
 # Figma Workshops
 
+**Teaching edition:** [Open the instructor kit](workshops/delivery/index.html) for the three Northeastern-branded lectures and guided breakout labs. Each workshop is 90 minutes or 60 minutes with a shorter lab.
+
 **Format:** Every workshop is 90 minutes by default, with a 60-minute compact version. Both keep the same 20-minute opening and 10-minute debrief; only the hands-on middle changes.
 
 ## About the workshops

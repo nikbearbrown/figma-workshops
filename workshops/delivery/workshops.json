@@ -1,0 +1,156 @@
+[
+  [
+    "01",
+    "Figma for educators and students",
+    "Improve something people already make: a slide, a chart, a site, or the first screen of a project.",
+    "workshop-01-educators-and-students.md",
+    [
+      [
+        "slides",
+        "Slides",
+        "A student wants the audience to know which of two pilot sections finished the workshop. A: 18 of 20 completions. B: 24 of 48 completions. The numbers are fictional.",
+        "Draft one slide with a takeaway headline, both counts, and a plain-text alternative. Do not infer why the rates differ.",
+        "Revise after a peer tells you the takeaway. Keep the source counts visible and label the data synthetic.",
+        "Without narration, can a peer say A had the higher completion rate and B had more completions? Can they point to both denominators?",
+        "One edited slide or sketch, with a screenshot and the peer’s takeaway.",
+        "figma-slides"
+      ],
+      [
+        "data-visualization",
+        "Data visualization",
+        "Use the corrected classroom CSV: A has 20 starts and 18 completions; B has 48 starts and 24 completions. The superseded version used 40 starts for B.",
+        "Make an editable comparison chart of completion rates. Define rate, include counts and a text alternative, and distinguish the corrected file from the old one.",
+        "Recompute rates from the counts and revise the chart or annotation where it disagrees. Do not explain the difference causally.",
+        "A must be 90%, B 50%. Can a peer recover the denominators from the chart or its text alternative? Reject the stale 60% for B.",
+        "An editable chart or sketch, a denominator check, and the change you made.",
+        "figma-data-visualization"
+      ],
+      [
+        "website",
+        "Club or portfolio website",
+        "Classroom club homepage has three useful destinations: Meeting times (Tuesdays, 5 pm), Join (interest form), and Contact (club mailbox). The first visitor wants to know when to attend.",
+        "Suggest two clearly different homepage layouts that use only these labels and facts. Keep meeting time findable on mobile. Use placeholders, not fabricated links.",
+        "Keep one layout and revise the first action after a timed peer walk. Preserve the contact route.",
+        "Can a cold visitor locate the first meeting time in ten seconds and explain where they would join?",
+        "One homepage frame or sketch and the observed first-click result.",
+        "figma-webdesigner"
+      ],
+      [
+        "project-ux",
+        "Project UX/UI outline",
+        "A capstone concept lets a student reserve equipment. Available item → choose slot → review → confirmation. If the slot is taken, let them choose again.",
+        "Map the shortest reservation flow and one failed slot state. Draft the first screen and show how the user gets back to availability.",
+        "Audit for dead ends and revise the failed reservation state; do not add features outside this journey.",
+        "Trace both successful booking and loss of a selected slot. Does the person know the reservation was not made and what to try next?",
+        "A flow plus one screen, with the success and recovery paths marked.",
+        "figma-appdesigner"
+      ]
+    ]
+  ],
+  [
+    "02",
+    "Figma as a design assistant for any job",
+    "Use a real constraint, make competing drafts, and inspect one consequential claim or state before accepting the design.",
+    "workshop-02-design-assistant.md",
+    [
+      [
+        "website",
+        "Website",
+        "Use the COE AI committee redesign case. Classroom wireframe links: AI guidance, Education accounts, Workshops, Contact. Task: find where to start with a Figma Education account.",
+        "Draft two materially different homepage structures, one grouped by resource and one by visitor task. Keep the resource links as labels; do not claim account eligibility.",
+        "Use a first-click test to pick and revise a structure. Keep the edit limited to the duplicated frame.",
+        "A new visitor can find the Education accounts entry and identify the next step. Verify any real destination separately.",
+        "Two first-pass structures in standard mode (one prebuilt in compact), one revised wireframe, and first-click evidence.",
+        "figma-webdesigner"
+      ],
+      [
+        "internal-tool",
+        "App or internal tool",
+        "An approval queue has records with request ID, owner, status and permission. A reviewer can approve Pending; someone without permission can read but cannot approve.",
+        "Create a normal approval flow and a read-only variant from the four fields. Add an empty queue state. Do not invent permissions or an approval event.",
+        "Walk a no-permission case; revise the control and message if it implies approval worked.",
+        "The permitted person can complete the task; a read-only person cannot see a false success and knows whom to ask.",
+        "A state map, a revised screen, and the permission test result.",
+        "figma-appdesigner"
+      ],
+      [
+        "dashboard",
+        "Dashboard or data visualization",
+        "Synthetic service queue: Team A closes 18 of 20 tickets, Team B 24 of 48. A manager needs rates with volumes, not a rank stripped of context.",
+        "Draft a two-metric view for closure rate and volume; show numerator, denominator, time-window label marked not provided, and missing-data treatment.",
+        "Check a case with zero tickets. Keep that rate undefined, not 0%, and annotate what a decision-maker cannot infer from this snapshot.",
+        "Rates reconcile (90% and 50%); N=0 has no rate. A peer can distinguish counts from rates.",
+        "One dashboard state, the missing-data treatment, and the manual check.",
+        "figma-data-visualization"
+      ],
+      [
+        "system-diagram",
+        "System or agent diagram",
+        "Starter evidence: intake → format validation → review queue is stated as implemented. Reviewer approval → publish is planned. A retry on invalid input is not documented.",
+        "Draw a small route diagram; mark supplied implemented edges, planned edges, and unknowns by both label and color. Include the human approval boundary.",
+        "Check every edge against the starter evidence. Remove or flag any inferred retry or publish mechanism.",
+        "A partner can identify the human approval boundary and distinguish what the specification says from what is planned. No undocumented transition is labeled verified.",
+        "One diagram and a short edge-by-edge check against the provided specification.",
+        "figma-to-flowchart"
+      ],
+      [
+        "slides",
+        "Slides",
+        "A status update says the demo ran locally and a user task passed in one test. Hosted deployment and evaluation with more people are planned, not confirmed.",
+        "Draft one stakeholder slide that separates what was observed from what is planned. Add a visible limitation and no invented success metric.",
+        "Have a peer explain the slide’s claim. Revise anything that sounds like a hosted release or broader validation.",
+        "A peer can name one verified result and one open item. Unverified deployment is never shown as shipped.",
+        "Slide or sketch, revised headline, and the peer’s interpretation.",
+        "figma-slides"
+      ],
+      [
+        "game-ui",
+        "Game UI",
+        "Pause menu mockup spec: Resume, Settings, Quit. Keyboard action starts on Resume, Escape returns to the game, and Quit asks for confirmation. No engine is required for the manual route.",
+        "Draft a pause menu with intended focus order and a confirm/cancel path. Name what can be checked on canvas versus only in the game engine.",
+        "Walk keyboard paths on the diagram. If Godot is preinstalled, check one actual import or input path and label exactly what ran.",
+        "Cancel returns to the menu and Escape resumes; a canvas walk is not proof of engine behavior.",
+        "Annotated frame plus a path check, with engine status explicitly marked run or not run.",
+        "figma-to-godot"
+      ]
+    ]
+  ],
+  [
+    "03",
+    "Design for learning, not just for use",
+    "Build a practice experience that leaves the target decision to the learner, then see what they can do on a fresh case.",
+    "workshop-03-learning-experience-design.md",
+    [
+      [
+        "feedback",
+        "Practice and feedback",
+        "Fictional kit policy: send to inspection if the tag is missing OR the latch is damaged. Otherwise shelf. If unknown facts leave the route unresolved, ask. Practice: tag present, latch damaged, box dry.",
+        "Build an attempt → cue → re-decision → worked-answer sequence. Keep the verdict off the cue frame. Provide a neutral prompt for a blank attempt.",
+        "Try one bypass such as blank input or help. Revise whichever state leaks the answer or skips the learner’s reasoning.",
+        "A learner commits route and reason before the verdict, gets a useful cue, then decides again. Blank input does not reveal the answer.",
+        "Four frames or cards, one bypass test, and the revision.",
+        ""
+      ],
+      [
+        "access",
+        "Accessible equivalent route",
+        "Same kit policy: inspect if tag missing OR latch damaged; otherwise shelf. Practice: tag present, latch damaged, box dry. A learner must choose a route and explain why.",
+        "Create equivalent visual and text or spoken versions. Preserve every fact, the policy, and the requirement to give a reason. Give no extra hint in the alternative route.",
+        "Have a peer try the alternate route without looking at the first; change any missing fact, accidental cue, or barrier they identify.",
+        "Both routes preserve the same decision and require the same rationale; the alternate does not reveal the verdict early.",
+        "Two accessible equivalent representations and a documented parity check.",
+        ""
+      ],
+      [
+        "evaluation",
+        "Fresh-case evaluation",
+        "The job is applying the provided policy, not memorizing it. Keep the policy available, remove recommendations, and use the facilitator’s separate fresh-case card; do not open the answer key in advance.",
+        "Draft a neutral response card with fields for route and reason, and a scorer sheet with separate 0/1 fields for each. Use no case facts and do not generate an answer.",
+        "Run the fresh case with a peer, with no AI or coaching during the attempt. Score route and reason separately after they commit. Note anything that invalidated the check.",
+        "A second scorer can distinguish right route with wrong reason. Record any hints as a deviation. One immediate check is not retention or causal evidence.",
+        "A blank response card, de-identified scores and one revision. No names or raw learner logs.",
+        ""
+      ]
+    ]
+  ]
+]
