@@ -60,7 +60,7 @@ Bad interfaces create training demand. Much of what institutions call a training
 
 So the order is: [Workshop 2](workshop-02-design-assistant.md) makes tools usable; this workshop handles what remains a genuine capability gap. In one line: we don't train people around bad design.
 
-## Agenda (2.5 hours)
+## Agenda (90 minutes, standard)
 
 **Promise.** An educator turns a policy or procedure into a short practice sequence with an attempt, feedback, a revision, and a fresh case. They leave with evidence about whether it works, not just how it looks.
 
@@ -68,13 +68,25 @@ So the order is: [Workshop 2](workshop-02-design-assistant.md) makes tools usabl
 |---|---|---|---|
 | 0:00–0:10 | Everyday design work | [Shared opening](shared-opening.md#minutes-010--you-already-do-design-work): slides, charts, websites, portfolios, and projects | Shared orientation |
 | 0:10–0:20 | Figma, MCP, Education, and Make | [Shared primer](shared-opening.md#minutes-1020--figma-mcp-education-access-and-make): show the same design task through two workflows | Shared orientation |
-| 0:20–0:45 | Align | First decide whether the barrier is a capability gap or a tool, process, or access problem. Then: outcome, the decision that shows it, then the check. Write the canonical case card | FigJam alignment map |
-| 0:45–1:15 | Draft the sequence | The agent drafts attempt, feedback and reveal frames and one alternate practice case from the policy. The educator checks every fact against the case card | `use_figma` with the learning-design rulebook; reveal-gate and parity checks run |
-| 1:15–1:25 | Break | | |
-| 1:25–1:55 | Two routes | Build the paper or keyboard route from the same case card. Run the parity check across both | Canvas text compared with the case card |
-| 1:55–2:15 | Peer run | A partner works through practice, then a fresh case with no AI and no hints. Leave one field blank on purpose to test recovery | Prototype or paper. The fresh case stays out of the agent's context |
-| 2:15–2:20 | Revision memo | One observation, one change, and one independent check that would show whether the change worked | [Frictional evidence card](frictional-evidence.md) |
-| 2:20–2:30 | Group discussion | [Shared debrief](shared-debrief.md): discuss what you built, what the peer run revealed, and what got in the way | No deliverable |
+| 0:20–0:30 | Align | Pick one learning decision and specify what independent performance will look like | Case card |
+| 0:30–0:50 | Draft | Build one attempt, a feedback/reveal step that follows commitment, and a chance to revise | One practice sequence |
+| 0:50–1:10 | Peer run | A partner uses the sequence, then answers a separate prepared fresh case without hints or AI | Observation on practice and fresh case |
+| 1:10–1:20 | Revise | Fix one critical issue. Compare a prebuilt alternate route if time permits | Evidence card |
+| 1:20–1:30 | Group discussion | [Shared debrief](shared-debrief.md): discuss what you built, what the peer run revealed, and what got in the way | No deliverable |
+
+### Compact agenda (60 minutes)
+
+Keep the same opener and debrief. The facilitator prepares starting files in advance.
+
+| Time | What happens |
+|---|---|
+| 0:00–0:10 | Everyday design tasks: [shared opening](shared-opening.md). |
+| 0:10–0:20 | Figma, MCP, Education, and Make: [shared primer](shared-opening.md). |
+| 0:20–0:25 | Use a prewritten case card with one decision. |
+| 0:25–0:40 | Edit one attempt or feedback/reveal step in an existing sequence. |
+| 0:40–0:50 | A partner tries it and answers one prepared fresh case without hints; note one change. |
+| 0:50–1:00 | [Group discussion only](shared-debrief.md). |
+
 
 **Default content:** the fictional [Route a kit return](https://github.com/nikbearbrown/learning-experience-design-ai-one/tree/main/module) mini-module. **Bring-your-own lane:** faculty may bring a real policy or procedure instead, following the lane structure from [Workshop 2](workshop-02-design-assistant.md), with no identifiable learner data.
 

@@ -115,7 +115,7 @@ Every job designs something, but only Track 1 and part of Track 2 are trained an
 
 ## 4. The workshop
 
-**Promise.** In three hours, a non-designer brings a real system and leaves with one refined, task-tested design and a written record of why it beat the alternatives.
+**Promise.** In 90 minutes, a non-designer brings a real system and leaves with one refined, task-tested design and a written record of why it beat the alternatives.
 
 **What's graded.** Judgment, not polish. Generation takes minutes. Choosing, testing and refining is the workshop.
 
@@ -134,20 +134,31 @@ Participants pick the lane closest to their job.
 
 **Run two or three lanes in the first pilot, not six.** Facilitators can't support six toolchains, and the tools aren't equally ready. figma-webdesigner and figma-appdesigner are both labeled early. figma-to-flowchart has a small CLI (`init`, `check`) and a worked example, but not the write receipts and post-write audit its siblings have. Website, app and dashboard cover the widest slice of the job list. Add lanes once each has survived a dry run.
 
-### Agenda (three hours)
+### Agenda (90 minutes, standard)
 
 | Time | Block | What happens | Evidence produced |
 |---|---|---|---|
 | 0:00–0:10 | Everyday design work | [Shared opening](shared-opening.md#minutes-010--you-already-do-design-work): slides, charts, websites, portfolios, and projects | Shared orientation |
 | 0:10–0:20 | Figma, MCP, Education, and Make | [Shared primer](shared-opening.md#minutes-1020--figma-mcp-education-access-and-make): show the same design task through two workflows | Shared orientation |
-| 0:20–0:40 | Brief | Pick a lane. Walk one failed task, then load your own material. Write one paragraph: who the user is, the one task they must finish, the one failure that matters, the constraints | Brief in the skill's input format |
-| 0:40–1:05 | Generate | The skill produces three to five drafts through the MCP, each with its rationale and rule findings. The facilitator checks that the drafts differ in structure, not just styling | Draft set |
-| 1:05–1:35 | Judge | Run the judging routine below on every draft with a partner. Eliminate down to one | Elimination notes |
-| 1:35–1:45 | Break | | |
-| 1:45–2:20 | Refine | Improve the survivor by hand and with targeted agent edits on a duplicate. Re-run the skill's audit | Refined design, audit diff |
-| 2:20–2:45 | Test again | A new partner attempts the same task cold. Record wrong turns and any hints needed | Task result |
-| 2:45–2:50 | Decide and hand off | Finish the decision record and optional handoff | Decision record |
-| 2:50–3:00 | Group discussion | [Shared debrief](shared-debrief.md): talk about what you built, the decisions you made, and what got in the way | No deliverable |
+| 0:20–0:30 | Brief | Choose one lane and one real task, including a consequential failure state | One-paragraph brief |
+| 0:30–0:50 | Draft | Make two alternatives for that task, not a full system | Two drafts |
+| 0:50–1:05 | Judge | A partner walks the task and one failure state; compare one agent claim against the canvas | One observed issue |
+| 1:05–1:20 | Refine and recheck | Fix one issue, rerun the failed check, and record the decision | One revised flow and check |
+| 1:20–1:30 | Group discussion | [Shared debrief](shared-debrief.md): talk about what you built, the decisions you made, and what got in the way | No deliverable |
+
+### Compact agenda (60 minutes)
+
+Keep the same opener and debrief. The facilitator prepares starting files in advance.
+
+| Time | What happens |
+|---|---|
+| 0:00–0:10 | Everyday design tasks: [shared opening](shared-opening.md). |
+| 0:10–0:20 | Figma, MCP, Education, and Make: [shared primer](shared-opening.md). |
+| 0:20–0:25 | Use a preloaded brief and two starter drafts of one flow. |
+| 0:25–0:40 | Have a partner walk the task and one failure state; pick a draft and fix one issue. |
+| 0:40–0:50 | Recheck the change and record why you kept it. |
+| 0:50–1:00 | [Group discussion only](shared-debrief.md). |
+
 
 ### The judging routine
 

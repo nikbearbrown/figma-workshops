@@ -1,5 +1,7 @@
 # Figma Workshops
 
+**Format:** Every workshop is 90 minutes by default, with a 60-minute compact version. Both keep the same 20-minute opening and 10-minute debrief; only the hands-on middle changes.
+
 ## About the workshops
 
 A proposed workshop series for instructors, students, researchers, engineers, and campus teams who are not necessarily designers. Learn to put a complex idea on a canvas, give an agent bounded context, and check whether its work helps someone complete a task. The proposal draws on the supplied INFO 7375 Design Engineering syllabus and existing Figma teaching and engineering materials. No programming is required for the core workshop.

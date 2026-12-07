@@ -25,7 +25,7 @@ The design-assistant mechanism is the same across all three. What changes is the
 | Setup | Nothing to install for participants | Agent client, MCP, skills, Python | Same as Workshop 2, or facilitator-run |
 | What they leave with | One improved artifact they'll actually use | One task-tested design and a decision record | A practice sequence, a peer-run result, a revision memo |
 | What's assessed | Would they use it again? Did it beat their usual tool? | Judgment: the task walk, states, rule findings, recorded decisions | Learning evidence: parity, the reveal gate, fresh-case performance |
-| Length | 75–90 minutes | 3 hours | 2.5 hours |
+| Length | 90 standard / 60 compact | 90 standard / 60 compact | 90 standard / 60 compact |
 
 Workshop 1 is the on-ramp. Someone who leaves with a better deck and a good experience is the person who signs up for Workshop 2 or 3.
 
@@ -42,7 +42,7 @@ Workshop 1 is the on-ramp. Someone who leaves with a better deck and a good expe
 
 **Student portfolios** can feed a planned student portfolio catalog: students leave with a site and a catalog entry.
 
-## Agenda (90 minutes)
+## Agenda (90 minutes, standard)
 
 **Pre-work (one email, a week ahead):**
 
@@ -53,11 +53,25 @@ Workshop 1 is the on-ramp. Someone who leaves with a better deck and a good expe
 |---|---|---|
 | 0:00–0:10 | Everyday design work | [Shared opening](shared-opening.md#minutes-010--you-already-do-design-work): slides, charts, websites, portfolios, and projects |
 | 0:10–0:20 | Figma, MCP, Education, and Make | [Shared primer](shared-opening.md#minutes-1020--figma-mcp-education-access-and-make): show the same design task through two workflows |
-| 0:20–0:30 | Choose one track | Pick a slide, chart, website/portfolio, or project flow. Name the audience and one task to test |
-| 0:30–0:50 | Draft | Make two structurally different drafts, manually or with the facilitator’s assistant |
-| 0:50–1:05 | Choose and fix | Pick one draft. Run the three-question check. Fix what fails, by hand or with targeted edits |
-| 1:05–1:20 | Compare | Put it next to the original made in their usual tool. Would you use this next time? What was faster, and what was slower? |
+| 0:20–0:30 | Choose one track | Name the audience and one task to test |
+| 0:30–0:50 | Draft | Make two structurally different drafts |
+| 0:50–1:05 | Check and revise | Run the three-question check and fix one issue |
+| 1:05–1:20 | Compare and hand off | Test the actual file or link and compare with your usual tool |
 | 1:20–1:30 | Group discussion | [Shared debrief](shared-debrief.md): talk about what you built or tried, what worked, and what got in the way. No new work |
+
+### Compact agenda (60 minutes)
+
+Keep the same opener and debrief. The facilitator prepares starting files in advance.
+
+| Time | What happens |
+|---|---|
+| 0:00–0:10 | Everyday design tasks: [shared opening](shared-opening.md). |
+| 0:10–0:20 | Figma, MCP, Education, and Make: [shared primer](shared-opening.md). |
+| 0:20–0:25 | Pick a starter and name one audience task. |
+| 0:25–0:40 | Make one targeted revision; compare it with the original. |
+| 0:40–0:50 | Have a peer try the task, fix one issue, and save. |
+| 0:50–1:00 | [Group discussion only](shared-debrief.md). |
+
 
 ### The three-question check
 
@@ -69,7 +83,7 @@ A lighter version of [Workshop 2's judging card](workshop-02-design-assistant.md
 
 ## Practical risks
 
-**Keep it to 90 minutes.** Faculty won't give an evangelism session three hours. One artifact per person, done well, beats a tour of every lane.
+**Keep it to 90 minutes.** Use the 60-minute version for a shorter slot. One artifact per person, done well, beats a tour of every lane.
 
 **Participants can't install anything.** If the skills need a terminal and Python, faculty won't get through setup in 90 minutes. Two options: a facilitator-run version, where participants bring their material, the facilitator drives the tools and participants make the decisions; or a packaged no-terminal path, tested on a colleague's laptop before anyone else sees it. Run the first pilot facilitator-led.
 
