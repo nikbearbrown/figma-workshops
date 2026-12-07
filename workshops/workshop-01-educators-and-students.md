@@ -51,10 +51,11 @@ Workshop 1 is the on-ramp. Someone who leaves with a better deck and a good expe
 
 | Time | Block | What happens |
 |---|---|---|
-| 0:00–0:10 | One before and after | Show a real artifact from a real course, a deck or a site, improved by the assistant. Ask the room what changed and why it reads better. No feature tour |
-| 0:10–0:20 | Pick a lane | Participants open what they brought and choose a lane |
-| 0:20–0:45 | Draft | The assistant produces two or three structurally different drafts from their own material |
-| 0:45–1:05 | Choose and fix | Pick one draft. Run the three-question check. Fix what fails, by hand or with targeted edits |
+| 0:00–0:10 | Everyday design work | [Shared opening](shared-opening.md#minutes-010--you-already-do-design-work): slides, charts, websites, portfolios, and projects |
+| 0:10–0:20 | Figma, MCP, Education, and Make | [Shared primer](shared-opening.md#minutes-1020--figma-mcp-education-access-and-make): show the same design task through two workflows |
+| 0:20–0:30 | Choose one track | Pick a slide, chart, website/portfolio, or project flow. Name the audience and one task to test |
+| 0:30–0:50 | Draft | Make two structurally different drafts, manually or with the facilitator’s assistant |
+| 0:50–1:05 | Choose and fix | Pick one draft. Run the three-question check. Fix what fails, by hand or with targeted edits |
 | 1:05–1:20 | Compare | Put it next to the original made in their usual tool. Would you use this next time? What was faster, and what was slower? |
 | 1:20–1:30 | Share and take home | Two or three people show their before and after. Everyone leaves with their file and a one-page guide for doing it again alone |
 

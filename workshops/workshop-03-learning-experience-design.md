@@ -66,8 +66,9 @@ So the order is: [Workshop 2](workshop-02-design-assistant.md) makes tools usabl
 
 | Time | Block | What happens | Figma and agent role |
 |---|---|---|---|
-| 0:00–0:20 | Find the barrier | Is this a capability gap, or a tool, process or access problem? Decide before designing anything | FigJam, by hand |
-| 0:20–0:45 | Align | Outcome, then the decision that shows it, then the check. Write the canonical case card | FigJam alignment map |
+| 0:00–0:10 | Everyday design work | [Shared opening](shared-opening.md#minutes-010--you-already-do-design-work): slides, charts, websites, portfolios, and projects | Shared orientation |
+| 0:10–0:20 | Figma, MCP, Education, and Make | [Shared primer](shared-opening.md#minutes-1020--figma-mcp-education-access-and-make): show the same design task through two workflows | Shared orientation |
+| 0:20–0:45 | Align | First decide whether the barrier is a capability gap or a tool, process, or access problem. Then: outcome, the decision that shows it, then the check. Write the canonical case card | FigJam alignment map |
 | 0:45–1:15 | Draft the sequence | The agent drafts attempt, feedback and reveal frames and one alternate practice case from the policy. The educator checks every fact against the case card | `use_figma` with the learning-design rulebook; reveal-gate and parity checks run |
 | 1:15–1:25 | Break | | |
 | 1:25–1:55 | Two routes | Build the paper or keyboard route from the same case card. Run the parity check across both | Canvas text compared with the case card |

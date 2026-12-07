@@ -138,8 +138,9 @@ Participants pick the lane closest to their job.
 
 | Time | Block | What happens | Evidence produced |
 |---|---|---|---|
-| 0:00–0:20 | A tool nobody can use | Open with a frustrating everyday tool everyone knows: a cloud console, the LMS, a lab scheduler. Walk one failed task live. Then participants pick a lane | Chosen lane |
-| 0:20–0:40 | Brief | Load your own material. Write one paragraph: who the user is, the one task they must finish, the one failure that matters, the constraints | Brief in the skill's input format |
+| 0:00–0:10 | Everyday design work | [Shared opening](shared-opening.md#minutes-010--you-already-do-design-work): slides, charts, websites, portfolios, and projects | Shared orientation |
+| 0:10–0:20 | Figma, MCP, Education, and Make | [Shared primer](shared-opening.md#minutes-1020--figma-mcp-education-access-and-make): show the same design task through two workflows | Shared orientation |
+| 0:20–0:40 | Brief | Pick a lane. Walk one failed task, then load your own material. Write one paragraph: who the user is, the one task they must finish, the one failure that matters, the constraints | Brief in the skill's input format |
 | 0:40–1:05 | Generate | The skill produces three to five drafts through the MCP, each with its rationale and rule findings. The facilitator checks that the drafts differ in structure, not just styling | Draft set |
 | 1:05–1:35 | Judge | Run the judging routine below on every draft with a partner. Eliminate down to one | Elimination notes |
 | 1:35–1:45 | Break | | |
